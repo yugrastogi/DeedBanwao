@@ -147,7 +147,7 @@ Please guide me regarding the next steps.
               uppercase
             whitespace-nowrap
             tracking-[0.16em]
-              text-[#193A7E]
+              text-[#102A43]
               sm:mb-5
             sm:text-xs
             sm:tracking-[0.18em]
@@ -167,7 +167,7 @@ Please guide me regarding the next steps.
               font-semibold
               leading-[0.98]
               tracking-[-0.04em]
-              text-[#193A7E]
+              text-[#102A43]
               sm:text-[3.2rem]
               md:text-[3.85rem]
               lg:text-[3.85rem]
@@ -176,7 +176,7 @@ Please guide me regarding the next steps.
           >
             Property Registration in
             <br />
-            <span className="text-[#16A66A]">
+            <span className="text-[#2452C5]">
               Meerut.
             </span>
           </h1>
@@ -190,7 +190,7 @@ Please guide me regarding the next steps.
               text-[14px]
               font-medium
               leading-6
-              text-[#193A7E]/75
+              text-[#102A43]/75
               sm:mt-5
               sm:text-base
               sm:leading-7
@@ -229,7 +229,7 @@ Please guide me regarding the next steps.
                 justify-center
                 gap-2
                 rounded-full
-                bg-[#193A7E]
+                bg-[#102A43]
                 px-5
                 text-[13px]
                 font-semibold
@@ -238,7 +238,7 @@ Please guide me regarding the next steps.
                 transition-all
                 duration-300
                 hover:-translate-y-1
-                hover:bg-[#193A7E]
+                hover:bg-[#102A43]
                 sm:h-12
                 sm:px-7
                 sm:text-sm
@@ -286,8 +286,8 @@ Please guide me regarding the next steps.
                 transition-all
                 duration-300
                 hover:-translate-y-1
-                hover:border-[#193A7E]/20
-                hover:text-[#193A7E]
+                hover:border-[#102A43]/20
+                hover:text-[#102A43]
                 sm:h-12
                 sm:px-7
                 sm:text-sm
@@ -378,7 +378,7 @@ Please guide me regarding the next steps.
                     font-bold
                     uppercase
                     tracking-[0.18em]
-                    text-[#193A7E]/50
+                    text-[#102A43]/50
                     sm:text-xs
                   "
                 >
@@ -391,7 +391,7 @@ Please guide me regarding the next steps.
                     text-[21px]
                     font-semibold
                     tracking-[-0.03em]
-                    text-[#193A7E]
+                    text-[#102A43]
                     sm:text-[24px]
                   "
                 >
@@ -480,10 +480,10 @@ Please guide me regarding the next steps.
                         placeholder:text-black/25
                         transition-all
                         duration-300
-                        focus:border-[#193A7E]/30
+                        focus:border-[#102A43]/30
                         focus:bg-white
                         focus:ring-4
-                        focus:ring-[#193A7E]/[0.05]
+                        focus:ring-[#102A43]/[0.05]
                         sm:h-11
                         sm:text-[15px]
                       "
@@ -529,10 +529,10 @@ Please guide me regarding the next steps.
                         placeholder:text-black/25
                         transition-all
                         duration-300
-                        focus:border-[#193A7E]/30
+                        focus:border-[#102A43]/30
                         focus:bg-white
                         focus:ring-4
-                        focus:ring-[#193A7E]/[0.05]
+                        focus:ring-[#102A43]/[0.05]
                         sm:h-11
                         sm:text-[15px]
                       "
@@ -580,10 +580,10 @@ Please guide me regarding the next steps.
                         outline-none
                         transition-all
                         duration-300
-                        focus:border-[#193A7E]/30
+                        focus:border-[#102A43]/30
                         focus:bg-white
                         focus:ring-4
-                        focus:ring-[#193A7E]/[0.05]
+                        focus:ring-[#102A43]/[0.05]
                         sm:h-11
                         sm:text-[15px]
                       "
@@ -671,10 +671,10 @@ Please guide me regarding the next steps.
                       placeholder:text-black/25
                       transition-all
                       duration-300
-                      focus:border-[#193A7E]/30
+                      focus:border-[#102A43]/30
                       focus:bg-white
                       focus:ring-4
-                      focus:ring-[#193A7E]/[0.05]
+                      focus:ring-[#102A43]/[0.05]
                       sm:min-h-[68px]
                       sm:text-[15px]
                     "
@@ -696,7 +696,7 @@ Please guide me regarding the next steps.
                     justify-center
                     gap-2.5
                     rounded-[11px]
-                    bg-[#16A66A]
+                    bg-[#2452C5]
                     text-[14px]
                     font-semibold
                     text-white
@@ -704,7 +704,7 @@ Please guide me regarding the next steps.
                     transition-all
                     duration-300
                     hover:-translate-y-0.5
-                    hover:bg-[#16A66A]
+                    hover:bg-[#2452C5]
                     sm:h-11
                     sm:text-[15px]
                   "
@@ -785,9 +785,9 @@ Please guide me regarding the next steps.
                     items-center
                     justify-center
                     rounded-full
-                    bg-[#193A7E]/10
+                    bg-[#102A43]/10
                     text-[13px]
-                    text-[#193A7E]
+                    text-[#102A43]
                     sm:h-14
                     sm:w-14
                     sm:text-base lg:text-lg
@@ -810,7 +810,7 @@ Please guide me regarding the next steps.
                       text-sm
                       font-semibold
                       leading-tight
-                      text-[#193A7E]
+                      text-[#102A43]
                       sm:text-lg
                     "
                   >
@@ -822,7 +822,7 @@ Please guide me regarding the next steps.
                       mt-1
                       text-xs
                       leading-snug
-                      text-[#193A7E]/80
+                      text-[#102A43]/80
                       sm:mt-1.5
                       sm:text-base
                     "

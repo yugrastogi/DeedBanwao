@@ -73,7 +73,7 @@ lg:py-20
               h-px
               w-7
 
-              bg-[#193A7E]/15
+              bg-[#102A43]/15
 
               sm:w-20
 
@@ -92,7 +92,7 @@ lg:py-20
               uppercase
               tracking-[0.22em]
 
-              text-[#193A7E]/70
+              text-[#102A43]/70
 
               sm:text-[10px]
               sm:tracking-[0.25em]
@@ -111,7 +111,7 @@ lg:py-20
               h-px
               w-7
 
-              bg-[#193A7E]/15
+              bg-[#102A43]/15
 
               sm:w-20
 
@@ -137,7 +137,7 @@ lg:py-20
             leading-[0.94]
             tracking-[-0.05em]
 
-            text-[#193A7E]
+            text-[#102A43]
 
             sm:mt-7
             sm:text-[2.8rem]
@@ -157,7 +157,7 @@ lg:py-20
               font-normal
               italic
 
-              text-[#16A66A]
+              text-[#2452C5]
             "
           >
             To Registration.
@@ -178,7 +178,7 @@ lg:py-20
     text-[14px]
     leading-6
 
-    text-[#193A7E]/75
+    text-[#102A43]/75
 
     sm:text-[16px]
     sm:leading-7
@@ -230,7 +230,7 @@ lg:py-20
         mt-0
 
         border-t
-        border-[#193A7E]/15
+        border-[#102A43]/15
 
         pt-6
 

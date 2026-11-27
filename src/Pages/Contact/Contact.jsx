@@ -17,7 +17,7 @@ const Contact = () => {
         min-h-screen
         overflow-hidden
         bg-[#F3F7FB]
-        text-[#193A7E]
+        text-[#102A43]
       "
     >
 
@@ -88,7 +88,7 @@ const Contact = () => {
                   w-12
                   shrink-0
 
-                  bg-[#193A7E]/15
+                  bg-[#102A43]/15
 
                   sm:w-20
                   lg:w-24
@@ -106,7 +106,7 @@ const Contact = () => {
                   uppercase
                   tracking-[0.3em]
 
-                  text-[#193A7E]/60
+                  text-[#102A43]/60
                 "
               >
                 Get In Touch
@@ -120,7 +120,7 @@ const Contact = () => {
                   w-12
                   shrink-0
 
-                  bg-[#193A7E]/15
+                  bg-[#102A43]/15
 
                   sm:w-20
                   lg:w-24
@@ -143,7 +143,7 @@ const Contact = () => {
     font-semibold
     leading-[1.15]
     tracking-[-0.035em]
-    text-[#193A7E]
+    text-[#102A43]
     sm:text-[32px]
     md:text-[38px]
     lg:text-[44px]
@@ -151,11 +151,11 @@ const Contact = () => {
   "
 >
   <span className="block">
-    Have a <span className="text-[#193A7E]">Deed Drafting</span>
+    Have a <span className="text-[#102A43]">Deed Drafting</span>
   </span>
 
   <span className="block whitespace-nowrap">
-    or <span className="text-[#16A66A]">Property Documentation</span>
+    or <span className="text-[#2452C5]">Property Documentation</span>
   </span>
 
   <span className="block">
@@ -183,7 +183,7 @@ const Contact = () => {
                 text-base
                 leading-7
 
-                text-[#193A7E]/70
+                text-[#102A43]/70
 
                 sm:text-lg
                 sm:leading-8
@@ -237,7 +237,7 @@ const Contact = () => {
                 grid-cols-1
 
                 border-t
-                border-[#193A7E]/25
+                border-[#102A43]/25
 
                 py-8
 
@@ -258,7 +258,7 @@ const Contact = () => {
                     uppercase
                     tracking-[0.3em]
 
-                    text-[#193A7E]/50
+                    text-[#102A43]/50
                   "
                 >
                   Phone Number
@@ -289,7 +289,7 @@ const Contact = () => {
                     leading-tight
                     tracking-[-0.035em]
 
-                    text-[#193A7E]
+                    text-[#102A43]
 
                     transition-opacity
                     duration-300
@@ -317,7 +317,7 @@ const Contact = () => {
                 grid-cols-1
 
                 border-t
-                border-[#193A7E]/25
+                border-[#102A43]/25
 
                 py-8
 
@@ -338,7 +338,7 @@ const Contact = () => {
                     uppercase
                     tracking-[0.3em]
 
-                    text-[#193A7E]/50
+                    text-[#102A43]/50
                   "
                 >
                   Email
@@ -370,7 +370,7 @@ const Contact = () => {
                     leading-tight
                     tracking-[-0.035em]
 
-                    text-[#193A7E]
+                    text-[#102A43]
 
                     transition-opacity
                     duration-300
@@ -398,7 +398,7 @@ const Contact = () => {
                 grid-cols-1
 
                 border-t
-                border-[#193A7E]/25
+                border-[#102A43]/25
 
                 py-8
 
@@ -419,7 +419,7 @@ const Contact = () => {
                     uppercase
                     tracking-[0.3em]
 
-                    text-[#193A7E]/50
+                    text-[#102A43]/50
                   "
                 >
                   Location
@@ -447,7 +447,7 @@ const Contact = () => {
                     font-medium
                     leading-tight
                     tracking-[-0.035em]
-                    text-[#193A7E]
+                    text-[#102A43]
                     transition-opacity
                     duration-300
                     hover:opacity-50
@@ -489,7 +489,7 @@ const Contact = () => {
                 text-sm
                 leading-6
 
-                text-[#193A7E]/60
+                text-[#102A43]/60
               "
             >
               Prefer a quick conversation? Connect
@@ -520,7 +520,7 @@ const Contact = () => {
 
                 rounded-full
 
-                bg-[#16A66A]
+                bg-[#2452C5]
 
                 px-6
 
@@ -530,7 +530,7 @@ const Contact = () => {
                 duration-300
 
                 hover:-translate-y-1
-                hover:bg-[#16A66A]
+                hover:bg-[#2452C5]
 
                 hover:shadow-[0_18px_40px_rgba(22,166,106,0.20)]
 
@@ -638,20 +638,20 @@ const Contact = () => {
                   rounded-full
 
                   border
-                  border-[#193A7E]/15
+                  border-[#102A43]/15
 
                   bg-white
 
                   text-sm
                   font-semibold
-                  text-[#193A7E]
+                  text-[#102A43]
 
                   transition-all
                   duration-300
 
                   hover:-translate-y-1
-                  hover:border-[#193A7E]
-                  hover:bg-[#193A7E]
+                  hover:border-[#102A43]
+                  hover:bg-[#102A43]
                   hover:text-white
                 "
               >
@@ -695,20 +695,20 @@ const Contact = () => {
                   rounded-full
 
                   border
-                  border-[#193A7E]/15
+                  border-[#102A43]/15
 
                   bg-white
 
                   text-sm
                   font-semibold
-                  text-[#193A7E]
+                  text-[#102A43]
 
                   transition-all
                   duration-300
 
                   hover:-translate-y-1
-                  hover:border-[#193A7E]
-                  hover:bg-[#193A7E]
+                  hover:border-[#102A43]
+                  hover:bg-[#102A43]
                   hover:text-white
                 "
               >
@@ -748,7 +748,7 @@ const Contact = () => {
             gap-2
 
             border-t
-            border-[#193A7E]/25
+            border-[#102A43]/25
 
             pt-5
 

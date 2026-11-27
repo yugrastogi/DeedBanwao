@@ -177,7 +177,7 @@ const Services = () => {
                 h-px
                 w-7
                 shrink-0
-                bg-[#193A7E]/15
+                bg-[#102A43]/15
                 sm:w-20
                 lg:w-24
               "
@@ -192,7 +192,7 @@ const Services = () => {
                 font-semibold
                 uppercase
                 tracking-[0.22em]
-                text-[#193A7E]/60
+                text-[#102A43]/60
                 sm:text-[10px]
                 sm:tracking-[0.25em]
                 lg:text-[12px]
@@ -209,7 +209,7 @@ const Services = () => {
                 h-px
                 w-7
                 shrink-0
-                bg-[#193A7E]/15
+                bg-[#102A43]/15
                 sm:w-20
                 lg:w-24
               "
@@ -228,7 +228,7 @@ const Services = () => {
               font-semibold
               leading-[0.94]
               tracking-[-0.05em]
-              text-[#193A7E]
+              text-[#102A43]
               sm:mt-7
               sm:text-[2.8rem]
               md:text-[3.35rem]
@@ -244,7 +244,7 @@ const Services = () => {
               className="
                 font-normal
                 italic
-                text-[#16A66A]
+                text-[#2452C5]
               "
             >
               Handled Properly.
@@ -262,7 +262,7 @@ const Services = () => {
               max-w-[380px]
               text-[14px]
               leading-6
-              text-[#193A7E]/65
+              text-[#102A43]/65
               sm:mt-6
               sm:max-w-2xl
               sm:text-[16px]
@@ -355,7 +355,7 @@ const Services = () => {
                             font-semibold
                             uppercase
                             tracking-[0.16em]
-                            text-[#193A7E]/45
+                            text-[#102A43]/45
                             sm:text-[10px]
                             sm:tracking-[0.22em]
                             lg:text-[12px]
@@ -375,7 +375,7 @@ const Services = () => {
                             font-semibold
                             leading-tight
                             tracking-[-0.03em]
-                            text-[#193A7E]
+                            text-[#102A43]
                             sm:mt-1.5
                             sm:max-w-none
                             sm:text-[16px]
@@ -396,7 +396,7 @@ const Services = () => {
                           hidden
                           h-px
                           flex-1
-                          bg-[#193A7E]/10
+                          bg-[#102A43]/10
                           sm:mb-2
                           sm:block
                         "
@@ -454,7 +454,7 @@ const Services = () => {
               justify-center
               gap-2
               rounded-full
-              bg-[#193A7E]
+              bg-[#102A43]
               px-6
               text-[14px]
               font-semibold
@@ -463,7 +463,7 @@ const Services = () => {
               transition-all
               duration-300
               hover:-translate-y-1
-              hover:bg-[#193A7E]
+              hover:bg-[#102A43]
               hover:shadow-[0_18px_40px_rgba(25,58,126,0.24)]
               sm:h-14
               sm:gap-2.5
@@ -487,7 +487,7 @@ const Services = () => {
                 justify-center
                 rounded-full
                 bg-white
-                text-[#193A7E]
+                text-[#102A43]
                 transition-transform
                 duration-300
                 group-hover:scale-105
@@ -514,7 +514,7 @@ const Services = () => {
             text-center
             text-[9px]
             font-medium
-            text-[#193A7E]/35
+            text-[#102A43]/35
             sm:mt-4
             sm:text-[10px]
             lg:text-[12px]

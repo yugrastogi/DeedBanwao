@@ -39,7 +39,7 @@ sm:gap-10
 
           -translate-x-1/2
 
-          bg-[#193A7E]/15
+          bg-[#102A43]/15
 
           sm:top-[58px]
         "
@@ -67,9 +67,9 @@ sm:gap-10
         rounded-full
 
         border
-        border-[#193A7E]/15
+        border-[#102A43]/15
 
-        bg-[#193A7E]
+        bg-[#102A43]
 
         text-[14px]
         font-semibold
@@ -131,11 +131,11 @@ sm:gap-10
           rounded-[10px]
 
           border
-          border-[#193A7E]/10
+          border-[#102A43]/10
 
-          bg-[#193A7E]/[0.08]
+          bg-[#102A43]/[0.08]
 
-          text-[#193A7E]
+          text-[#102A43]
 
           sm:h-[37px]
           sm:w-[37px]
@@ -155,7 +155,7 @@ sm:gap-10
           uppercase
           tracking-[0.14em]
 
-          text-[#193A7E]/55
+          text-[#102A43]/55
 
           sm:text-[10px]
           sm:tracking-[0.24em]
@@ -184,7 +184,7 @@ sm:gap-10
         leading-[1.05]
         tracking-[-0.04em]
 
-        text-[#193A7E]
+        text-[#102A43]
 
         sm:mt-6
         sm:text-[2.55rem]
@@ -210,7 +210,7 @@ sm:gap-10
         text-[14px]
         leading-6
 
-        text-[#193A7E]/75
+        text-[#102A43]/75
 
         sm:mt-5
         sm:text-[16px]
@@ -234,7 +234,7 @@ sm:gap-10
         h-px
         w-10
 
-        bg-[#16A66A]
+        bg-[#2452C5]
 
         sm:mt-7
         sm:w-[68px]

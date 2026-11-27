@@ -12,7 +12,7 @@ import {
   FaXmark,
 } from "react-icons/fa6";
 
-import logo from "../../assets/images/deedbanwao-brand.png";
+import logo from "../../assets/images/deedbanwao_logo.svg";
 
 import ContactActions from "./ContactActions";
 import NavLinks from "./NavLinks";
@@ -583,7 +583,7 @@ Introduction: ${formData.get("introduction")}
 
                   rounded-full
 
-                  bg-[#193A7E]/[0.035]
+                  bg-[#102A43]/[0.035]
 
                   blur-[90px]
                 "
@@ -602,7 +602,7 @@ Introduction: ${formData.get("introduction")}
 
                   rounded-full
 
-                  bg-[#193A7E]/[0.025]
+                  bg-[#102A43]/[0.025]
 
                   blur-[90px]
                 "
@@ -704,7 +704,7 @@ Introduction: ${formData.get("introduction")}
 
                       rounded-full
 
-                      bg-[#193A7E]
+                      bg-[#102A43]
 
                       px-6
                       py-4
@@ -720,7 +720,7 @@ Introduction: ${formData.get("introduction")}
                       duration-300
 
                       hover:-translate-y-1
-                      hover:bg-[#193A7E]
+                      hover:bg-[#102A43]
 
                       hover:shadow-[0_16px_35px_rgba(25,58,126,0.24)]
 
@@ -741,15 +741,15 @@ Introduction: ${formData.get("introduction")}
       </div>
     </nav>
 
-    <div className="relative z-20 mt-[72px] border-b border-[#193A7E]/10 bg-[#EFF6FC] sm:mt-[76px]">
+    <div className="relative z-20 mt-[72px] border-b border-[#102A43]/10 bg-[#EFF6FC] sm:mt-[76px]">
       <div className="mx-auto flex w-full flex-nowrap items-center justify-end gap-2 px-3 py-3 pr-4 text-right sm:gap-5 sm:px-7 sm:pr-7 lg:px-10 lg:pr-10">
-        <p className="whitespace-nowrap text-[11px] font-medium leading-none text-[#193A7E] sm:text-base">
+        <p className="whitespace-nowrap text-[11px] font-medium leading-none text-[#102A43] sm:text-base">
           Join us as an associate
         </p>
         <button
           type="button"
           onClick={() => setAssociateFormOpen(true)}
-          className="inline-flex min-h-8 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#193A7E] px-3 py-2 text-[11px] font-semibold text-white transition-colors hover:bg-[#244A94] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#193A7E] sm:min-h-9 sm:gap-2 sm:px-5 sm:text-sm"
+          className="inline-flex min-h-8 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#102A43] px-3 py-2 text-[11px] font-semibold text-white transition-colors hover:bg-[#1D46B2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#102A43] sm:min-h-9 sm:gap-2 sm:px-5 sm:text-sm"
         >
           Send Request
           <FaArrowRight className="text-xs" />
@@ -766,7 +766,7 @@ Introduction: ${formData.get("introduction")}
           flex
           items-end
           justify-center
-          bg-[#193A7E]/45
+          bg-[#102A43]/45
           p-3
           backdrop-blur-sm
           sm:items-center
@@ -808,10 +808,10 @@ Introduction: ${formData.get("introduction")}
               items-center
               justify-center
               rounded-full
-              bg-[#193A7E]/[0.06]
-              text-[#193A7E]
+              bg-[#102A43]/[0.06]
+              text-[#102A43]
               transition-colors
-              hover:bg-[#193A7E]/10
+              hover:bg-[#102A43]/10
               sm:right-5
               sm:top-5
             "
@@ -822,7 +822,7 @@ Introduction: ${formData.get("introduction")}
           <div className="pr-12">
             <h2
               id="associate-advocate-title"
-              className="text-2xl font-semibold tracking-[-0.03em] text-[#193A7E] sm:text-3xl"
+              className="text-2xl font-semibold tracking-[-0.03em] text-[#102A43] sm:text-3xl"
             >
               Associate Advocate Request
             </h2>
@@ -832,41 +832,41 @@ Introduction: ${formData.get("introduction")}
             onSubmit={handleAssociateSubmit}
             className="mt-6 grid gap-4 sm:grid-cols-2"
           >
-            <label className="grid gap-1.5 text-sm font-semibold text-[#193A7E]">
+            <label className="grid gap-1.5 text-sm font-semibold text-[#102A43]">
               Name
-              <input name="name" required autoComplete="name" className="h-11 rounded-xl border border-[#193A7E]/12 bg-[#193A7E]/[0.025] px-3 text-base font-normal outline-none transition focus:border-[#193A7E]/45 focus:bg-white" />
+              <input name="name" required autoComplete="name" className="h-11 rounded-xl border border-[#102A43]/12 bg-[#102A43]/[0.025] px-3 text-base font-normal outline-none transition focus:border-[#102A43]/45 focus:bg-white" />
             </label>
-            <label className="grid gap-1.5 text-sm font-semibold text-[#193A7E]">
+            <label className="grid gap-1.5 text-sm font-semibold text-[#102A43]">
               Phone
-              <input name="phone" required type="tel" autoComplete="tel" className="h-11 rounded-xl border border-[#193A7E]/12 bg-[#193A7E]/[0.025] px-3 text-base font-normal outline-none transition focus:border-[#193A7E]/45 focus:bg-white" />
+              <input name="phone" required type="tel" autoComplete="tel" className="h-11 rounded-xl border border-[#102A43]/12 bg-[#102A43]/[0.025] px-3 text-base font-normal outline-none transition focus:border-[#102A43]/45 focus:bg-white" />
             </label>
-            <label className="grid gap-1.5 text-sm font-semibold text-[#193A7E]">
+            <label className="grid gap-1.5 text-sm font-semibold text-[#102A43]">
               Email
-              <input name="email" required type="email" autoComplete="email" className="h-11 rounded-xl border border-[#193A7E]/12 bg-[#193A7E]/[0.025] px-3 text-base font-normal outline-none transition focus:border-[#193A7E]/45 focus:bg-white" />
+              <input name="email" required type="email" autoComplete="email" className="h-11 rounded-xl border border-[#102A43]/12 bg-[#102A43]/[0.025] px-3 text-base font-normal outline-none transition focus:border-[#102A43]/45 focus:bg-white" />
             </label>
-            <label className="grid gap-1.5 text-sm font-semibold text-[#193A7E]">
+            <label className="grid gap-1.5 text-sm font-semibold text-[#102A43]">
               Working area
               <span className="relative">
-                <select name="area" required defaultValue="" className="h-11 w-full appearance-none rounded-xl border border-[#193A7E]/12 bg-[#193A7E]/[0.025] px-3 pr-10 text-base font-normal outline-none transition focus:border-[#193A7E]/45 focus:bg-white">
+                <select name="area" required defaultValue="" className="h-11 w-full appearance-none rounded-xl border border-[#102A43]/12 bg-[#102A43]/[0.025] px-3 pr-10 text-base font-normal outline-none transition focus:border-[#102A43]/45 focus:bg-white">
                   <option value="" disabled>Select your working area</option>
                   <option value="Meerut">Meerut</option>
                   <option value="Sardhana">Sardhana</option>
                   <option value="Mawana">Mawana</option>
                 </select>
-                <FaChevronDown className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-xs text-[#193A7E]/70" />
+                <FaChevronDown className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-xs text-[#102A43]/70" />
               </span>
             </label>
-            <label className="grid gap-1.5 text-sm font-semibold text-[#193A7E] sm:col-span-2">
+            <label className="grid gap-1.5 text-sm font-semibold text-[#102A43] sm:col-span-2">
               Bar Council Enrollment No.
-              <input name="barCouncilNumber" required className="h-11 rounded-xl border border-[#193A7E]/12 bg-[#193A7E]/[0.025] px-3 text-base font-normal outline-none transition focus:border-[#193A7E]/45 focus:bg-white" />
+              <input name="barCouncilNumber" required className="h-11 rounded-xl border border-[#102A43]/12 bg-[#102A43]/[0.025] px-3 text-base font-normal outline-none transition focus:border-[#102A43]/45 focus:bg-white" />
             </label>
-            <label className="grid gap-1.5 text-sm font-semibold text-[#193A7E] sm:col-span-2">
+            <label className="grid gap-1.5 text-sm font-semibold text-[#102A43] sm:col-span-2">
               A short introduction
-              <textarea name="introduction" required rows="4" className="resize-y rounded-xl border border-[#193A7E]/12 bg-[#193A7E]/[0.025] px-3 py-2.5 text-base font-normal outline-none transition focus:border-[#193A7E]/45 focus:bg-white" />
+              <textarea name="introduction" required rows="4" className="resize-y rounded-xl border border-[#102A43]/12 bg-[#102A43]/[0.025] px-3 py-2.5 text-base font-normal outline-none transition focus:border-[#102A43]/45 focus:bg-white" />
             </label>
             <button
               type="submit"
-              className="sm:col-span-2 mt-1 flex h-12 items-center justify-center gap-2 rounded-full bg-[#193A7E] px-6 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(25,58,126,0.18)] transition-all hover:-translate-y-0.5 hover:bg-[#193A7E]"
+              className="sm:col-span-2 mt-1 flex h-12 items-center justify-center gap-2 rounded-full bg-[#102A43] px-6 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(25,58,126,0.18)] transition-all hover:-translate-y-0.5 hover:bg-[#102A43]"
             >
               Join us as an Associate
               <FaArrowRight />

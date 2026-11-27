@@ -77,7 +77,7 @@ lg:py-16
 
         rounded-[24px]
 
-        bg-[#193A7E]
+        bg-[#102A43]
 
         px-6
         py-7
@@ -197,7 +197,7 @@ lg:py-16
 
               text-sm
               font-semibold
-              text-[#193A7E]
+              text-[#102A43]
 
               shadow-[0_10px_28px_rgba(0,0,0,0.14)]
 
@@ -245,9 +245,9 @@ lg:py-16
               rounded-full
 
               border
-              border-[#4FB3BF]/40
+              border-[#7898E6]/40
 
-              bg-[#4FB3BF]/[0.08]
+              bg-[#7898E6]/[0.08]
 
               px-6
 
@@ -259,8 +259,8 @@ lg:py-16
               duration-300
 
               hover:-translate-y-1
-              hover:border-[#4FB3BF]/70
-              hover:bg-[#4FB3BF]/[0.16]
+              hover:border-[#7898E6]/70
+              hover:bg-[#7898E6]/[0.16]
               hover:text-white
 
               sm:h-14

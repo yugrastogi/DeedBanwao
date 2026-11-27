@@ -83,7 +83,7 @@ lg:py-20
             w-7
             shrink-0
 
-            bg-[#193A7E]/15
+            bg-[#102A43]/15
 
             sm:w-20
 
@@ -102,7 +102,7 @@ lg:py-20
             uppercase
             tracking-[0.22em]
 
-            text-[#193A7E]/60
+            text-[#102A43]/60
 
             sm:text-[10px]
             sm:tracking-[0.32em]
@@ -121,7 +121,7 @@ lg:py-20
             w-7
             shrink-0
 
-            bg-[#193A7E]/15
+            bg-[#102A43]/15
 
             sm:w-20
 
@@ -145,7 +145,7 @@ lg:py-20
           leading-[0.94]
           tracking-[-0.05em]
 
-          text-[#193A7E]
+          text-[#102A43]
 
           sm:mt-7
           sm:text-[2.8rem]
@@ -165,7 +165,7 @@ lg:py-20
             font-normal
             italic
 
-            text-[#16A66A]
+            text-[#2452C5]
           "
         >
           We make it simple.
@@ -187,7 +187,7 @@ lg:py-20
           text-[14px]
           leading-5
 
-          text-[#193A7E]/65
+          text-[#102A43]/65
 
           sm:mt-6
           sm:max-w-3xl
@@ -213,7 +213,7 @@ lg:py-20
         mt-12
 
         border-t
-        border-[#193A7E]/10
+        border-[#102A43]/10
 
         sm:mt-20
       "

@@ -100,7 +100,7 @@ const ContactActions = ({ isLight = false }) => {
 
           rounded-full
 
-          bg-[#16A66A]
+          bg-[#2452C5]
 
           px-3
 
@@ -116,7 +116,7 @@ const ContactActions = ({ isLight = false }) => {
           duration-500
 
           hover:-translate-y-[1px]
-          hover:bg-[#16A66A]
+          hover:bg-[#2452C5]
 
           sm:w-auto
           sm:px-5

@@ -419,17 +419,17 @@ const ServiceCard = ({ service }) => {
         cursor-pointer
         rounded-[17px]
         border-2
-        border-[#193A7E]/[0.12]
+        border-[#102A43]/[0.12]
         bg-[#E1EAF3]
         p-[17px]
         shadow-[0_8px_30px_rgba(25,58,126,0.035)]
         transition-[border-color,border-width,box-shadow]
         duration-200
         ease-out
-        hover:border-[#16A66A]
-        focus-visible:border-[#16A66A]
+        hover:border-[#2452C5]
+        focus-visible:border-[#2452C5]
         focus-visible:outline-none
-        active:border-[#16A66A]
+        active:border-[#2452C5]
         sm:min-h-[289px]
         sm:rounded-[27px]
         sm:p-7
@@ -453,8 +453,8 @@ const ServiceCard = ({ service }) => {
             items-center
             justify-center
             rounded-[10px]
-            bg-[#193A7E]/[0.07]
-            text-[#193A7E]
+            bg-[#102A43]/[0.07]
+            text-[#102A43]
 
             sm:h-[54px]
             sm:w-[54px]
@@ -474,7 +474,7 @@ const ServiceCard = ({ service }) => {
             font-medium
             italic
             tracking-tight
-            text-[#193A7E]/30
+            text-[#102A43]/30
             sm:text-[10px]
             lg:text-[12px]
           "
@@ -503,7 +503,7 @@ const ServiceCard = ({ service }) => {
             font-semibold
             leading-[1.15]
             tracking-[-0.03em]
-            text-[#172B4D]
+            text-[#102A43]
             sm:text-[16px]
             sm:leading-[1.08]
             lg:text-[18px]
@@ -520,7 +520,7 @@ const ServiceCard = ({ service }) => {
           className="
             shrink-0
             text-[9px]
-            text-[#193A7E]/30
+            text-[#102A43]/30
             opacity-0
             transition-all
             duration-300
@@ -540,7 +540,7 @@ const ServiceCard = ({ service }) => {
           my-2.5
           h-px
           w-full
-          bg-[#193A7E]/[0.07]
+          bg-[#102A43]/[0.07]
           sm:my-5
         "
       />
@@ -555,7 +555,7 @@ const ServiceCard = ({ service }) => {
           line-clamp-3
           text-[14px]
           leading-6
-          text-[#193A7E]/70
+          text-[#102A43]/70
           sm:pt-4
           sm:text-[16px]
           sm:leading-7
@@ -581,7 +581,7 @@ const ServiceCard = ({ service }) => {
           h-px
           bg-gradient-to-r
           from-transparent
-          via-[#193A7E]/10
+          via-[#102A43]/10
           to-transparent
           sm:left-7
           sm:right-7

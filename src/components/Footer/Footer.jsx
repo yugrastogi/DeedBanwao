@@ -6,7 +6,7 @@ import {
   FaWhatsapp,
 } from "react-icons/fa";
 
-import logo from "../../assets/images/deedbanwao-brand.png";
+import logo from "../../assets/images/deedbanwao_logo.svg";
 
 import footerData from "./footer.data";
 
@@ -117,7 +117,7 @@ const Footer = () => {
                 text-sm
                 leading-7
 
-                text-[#172B4D]/70
+                text-[#102A43]/70
 
                 sm:text-base
                 sm:leading-8
@@ -140,7 +140,7 @@ const Footer = () => {
                 font-semibold
                 uppercase
                 tracking-[0.25em]
-                text-[#172B4D]/50
+                text-[#102A43]/50
               "
             >
               Explore
@@ -159,13 +159,13 @@ const Footer = () => {
 
                     text-sm
                     font-medium
-                    text-[#172B4D]/75
+                    text-[#102A43]/75
 
                     transition-all
                     duration-300
 
                     hover:translate-x-1
-                    hover:text-[#193A7E]
+                    hover:text-[#102A43]
                   "
                 >
                   {link.name}
@@ -185,7 +185,7 @@ const Footer = () => {
                 font-semibold
                 uppercase
                 tracking-[0.25em]
-                text-[#172B4D]/50
+                text-[#102A43]/50
               "
             >
               Get In Touch
@@ -207,12 +207,12 @@ const Footer = () => {
 
                   text-sm
                   font-medium
-                  text-[#172B4D]/75
+                  text-[#102A43]/75
 
                   transition-all
                   duration-300
 
-                  hover:text-[#16A66A]
+                  hover:text-[#2452C5]
                 "
               >
                 <FaWhatsapp className="text-base" />
@@ -238,12 +238,12 @@ const Footer = () => {
 
                   text-sm
                   font-medium
-                  text-[#172B4D]/75
+                  text-[#102A43]/75
 
                   transition-all
                   duration-300
 
-                  hover:text-[#193A7E]
+                  hover:text-[#102A43]
                 "
               >
                 <FaPhone className="text-xs" />
@@ -266,12 +266,12 @@ const Footer = () => {
 
                   text-sm
                   font-medium
-                  text-[#172B4D]/75
+                  text-[#102A43]/75
 
                   transition-all
                   duration-300
 
-                  hover:text-[#193A7E]
+                  hover:text-[#102A43]
                 "
               >
                 <FaEnvelope className="text-xs" />
@@ -292,10 +292,10 @@ const Footer = () => {
                   text-sm
                   font-medium
                   leading-6
-                  text-[#172B4D]/75
+                  text-[#102A43]/75
                   transition-colors
                   duration-300
-                  hover:text-[#193A7E]
+                  hover:text-[#102A43]
                 "
               >
                 <FaMapMarkerAlt className="mt-1 shrink-0 text-xs" />
@@ -324,7 +324,7 @@ const Footer = () => {
             gap-4
 
             border-t
-            border-[#193A7E]/15
+            border-[#102A43]/15
 
             py-6
 
@@ -339,7 +339,7 @@ const Footer = () => {
             className="
               text-[11px]
               font-medium
-              text-[#172B4D]/45
+              text-[#102A43]/45
 
               sm:text-xs
             "
@@ -362,12 +362,12 @@ const Footer = () => {
               font-semibold
               uppercase
               tracking-[0.18em]
-              text-[#172B4D]/50
+              text-[#102A43]/50
 
               transition-all
               duration-300
 
-              hover:text-[#193A7E]
+              hover:text-[#102A43]
             "
           >
             Back To Top
@@ -384,9 +384,9 @@ const Footer = () => {
                 rounded-full
 
                 border
-                border-[#193A7E]/15
+                border-[#102A43]/15
 
-                bg-[#193A7E]/[0.06]
+                bg-[#102A43]/[0.06]
               "
             >
               <FaArrowUp className="text-[9px]" />
