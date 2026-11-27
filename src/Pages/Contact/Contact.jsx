@@ -518,7 +518,7 @@ const Contact = () => {
                 items-center
                 justify-between
 
-                rounded-full
+                rounded-[22px]
 
                 bg-[#2452C5]
 
@@ -558,7 +558,7 @@ const Contact = () => {
                     items-center
                     justify-center
 
-                    rounded-full
+                    rounded-[22px]
 
                     bg-white/10
 
@@ -635,7 +635,7 @@ const Contact = () => {
                   justify-center
                   gap-3
 
-                  rounded-full
+                  rounded-[22px]
 
                   border
                   border-[#102A43]/15
@@ -692,7 +692,7 @@ const Contact = () => {
                   justify-center
                   gap-3
 
-                  rounded-full
+                  rounded-[22px]
 
                   border
                   border-[#102A43]/15
