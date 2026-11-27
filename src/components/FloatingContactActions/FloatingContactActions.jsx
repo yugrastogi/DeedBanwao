@@ -36,7 +36,7 @@ const FloatingContactActions = () => {
           w-12
           items-center
           justify-center
-          rounded-[22px]
+          rounded-full
           bg-[#2452C5]
           text-xl
           text-white
@@ -59,7 +59,7 @@ const FloatingContactActions = () => {
           w-12
           items-center
           justify-center
-          rounded-[22px]
+          rounded-full
           bg-[#102A43]
           text-lg
           text-white
