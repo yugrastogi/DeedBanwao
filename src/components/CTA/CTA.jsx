@@ -189,7 +189,7 @@ lg:py-16
               justify-center
               gap-2
 
-              rounded-full
+              rounded-[22px]
 
               bg-white
 
@@ -242,7 +242,7 @@ lg:py-16
               justify-center
               gap-2
 
-              rounded-full
+              rounded-[22px]
 
               border
               border-[#7898E6]/40
