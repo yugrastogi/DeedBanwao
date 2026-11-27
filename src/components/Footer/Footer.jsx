@@ -101,10 +101,10 @@ const Footer = () => {
               src={logo}
               alt="DeedBanwao"
               className="
-                h-10
+                h-12
                 w-auto
 
-                sm:h-11
+                sm:h-14
               "
             />
 
