@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 680" role="img" aria-labelledby="title desc">
-<title id="title">DeedBanwao — LegalTech Platform</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 570" role="img" aria-labelledby="title desc">
+<title id="title">DeedBanwao</title>
 <desc id="desc">DeedBanwao logo with a navy house and document symbol, blue arrow, and navy and blue wordmark.</desc>
 <g fill="none" stroke-linejoin="miter" stroke-linecap="square">
   <path d="M28 292 300 36 572 292H478V492H128V292Z" stroke="#102A43" stroke-width="27"/>
@@ -12,5 +12,4 @@
   <text x="650" y="328" font-size="244" letter-spacing="-11" fill="#102A43">Deed</text>
   <text x="650" y="535" font-size="244" letter-spacing="-11" fill="#2452C5">Banwao</text>
 </g>
-<text x="975" y="625" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="400" letter-spacing="1" fill="#111111">LegalTech Platform</text>
 </svg>
