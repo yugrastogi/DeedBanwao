@@ -55,3 +55,9 @@ label {
 .font-body {
   font-family: var(--font-body);
 }
+
+
+/* Keep all button controls consistent with the primary WhatsApp CTA. */
+button {
+  border-radius: 22px !important;
+}
