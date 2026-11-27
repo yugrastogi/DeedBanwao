@@ -363,10 +363,10 @@ Introduction: ${formData.get("introduction")}
           src={logo}
           alt="DeedBanwao"
           className="
-            h-9
+            h-12
             w-auto
 
-            sm:h-10
+            sm:h-14
           "
         />
       </div>
@@ -655,10 +655,10 @@ Introduction: ${formData.get("introduction")}
                     src={logo}
                     alt="DeedBanwao"
                     className="
-                      h-10
+                      h-12
                       w-auto
 
-                      sm:h-11
+                      sm:h-14
                     "
                   />
                 </div>
