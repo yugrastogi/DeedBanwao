@@ -221,6 +221,7 @@ Please guide me regarding the next steps.
             <button
               type="button"
               onClick={() => navigate("/contact")}
+              style={{ borderRadius: "9999px" }}
               className="
                 group
                 flex
@@ -687,6 +688,7 @@ Please guide me regarding the next steps.
 
                 <button
                   type="submit"
+                  style={{ borderRadius: "9999px" }}
                   className="
                     group
                     flex
