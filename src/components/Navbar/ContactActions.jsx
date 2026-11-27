@@ -35,7 +35,7 @@ const ContactActions = ({ isLight = false }) => {
           justify-center
           gap-2
 
-          rounded-full
+          rounded-[22px]
 
           px-3
 
@@ -98,7 +98,7 @@ const ContactActions = ({ isLight = false }) => {
           justify-center
           gap-2
 
-          rounded-full
+          rounded-[22px]
 
           bg-[#2452C5]
 
