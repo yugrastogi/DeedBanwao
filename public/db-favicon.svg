@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620">
-<rect width="600" height="620" rx="70" fill="#FFFFFF" fill-opacity="0"/>
-<g fill="none" stroke-linejoin="miter" stroke-linecap="square">
-<path d="M28 292 300 36 572 292H478V492H128V292Z" stroke="#102A43" stroke-width="27"/>
-<path d="M382 83H472V222" stroke="#102A43" stroke-width="27"/>
-<path d="M196 278H412M196 326H412M196 374H412M196 422H326" stroke="#102A43" stroke-width="23"/>
-<path d="M408 492H492V414L586 508 492 602V524H408Z" fill="#2452C5" stroke="#2452C5" stroke-width="8"/>
-<path d="M492 458 542 508 492 558Z" fill="#FFFFFF" stroke="none"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520">
+  <title>DeedBanwao</title>
+  <g fill="none" stroke-linejoin="miter" stroke-linecap="square">
+    <path d="M28 292 300 36 572 292H478V492H128V292Z" stroke="#102A43" stroke-width="27"/>
+    <path d="M382 83H472V222" stroke="#102A43" stroke-width="27"/>
+    <path d="M196 278H412M196 326H412M196 374H412M196 422H326" stroke="#102A43" stroke-width="23"/>
+  </g>
+</svg>
