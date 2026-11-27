@@ -749,8 +749,7 @@ Introduction: ${formData.get("introduction")}
         <button
           type="button"
           onClick={() => setAssociateFormOpen(true)}
-          style={{ borderRadius: "22px" }}
-          className="inline-flex min-h-8 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-[22px] bg-[#102A43] px-3 py-2 text-[11px] font-semibold text-white transition-colors hover:bg-[#1D46B2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#102A43] sm:min-h-9 sm:gap-2 sm:px-5 sm:text-sm"
+          className="inline-flex min-h-8 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-[14px] bg-[#102A43] px-3 py-2 text-[11px] font-semibold text-white transition-colors hover:bg-[#1D46B2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#102A43] sm:min-h-9 sm:gap-2 sm:px-5 sm:text-sm"
         >
           Send Request
           <FaArrowRight className="text-xs" />

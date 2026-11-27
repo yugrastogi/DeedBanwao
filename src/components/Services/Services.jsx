@@ -26,7 +26,7 @@ const Services = () => {
   const [showAll, setShowAll] = useState(false);
 
   const contentRef = useRef(null);
-  const isFirstRender = useRef(true);
+  const hasToggled = useRef(false);
   const isAnimating = useRef(false);
 
   const initialServices = services.slice(
@@ -52,9 +52,8 @@ const Services = () => {
       return;
     }
 
-    // Skip animating on first mount — just show it as-is.
-    if (isFirstRender.current) {
-      isFirstRender.current = false;
+    // Skip animating on initial mount (including React StrictMode double-invoke).
+    if (!hasToggled.current) {
       return;
     }
 
@@ -107,6 +106,7 @@ const Services = () => {
     const container = contentRef.current;
 
     if (!container) {
+      hasToggled.current = true;
       setShowAll((previous) => !previous);
       return;
     }
@@ -124,6 +124,7 @@ const Services = () => {
       ease: "power2.in",
       stagger: 0.02,
       onComplete: () => {
+        hasToggled.current = true;
         setShowAll((previous) => !previous);
       },
     });

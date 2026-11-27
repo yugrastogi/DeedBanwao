@@ -221,7 +221,6 @@ Please guide me regarding the next steps.
             <button
               type="button"
               onClick={() => navigate("/contact")}
-              style={{ borderRadius: "9999px" }}
               className="
                 group
                 flex
@@ -229,7 +228,7 @@ Please guide me regarding the next steps.
                 items-center
                 justify-center
                 gap-2
-                rounded-full
+                rounded-[22px]
                 bg-[#102A43]
                 px-5
                 text-[13px]
@@ -275,7 +274,7 @@ Please guide me regarding the next steps.
                 items-center
                 justify-center
                 gap-2
-                rounded-full
+                rounded-[22px]
                 border
                 border-black/[0.08]
                 bg-white
@@ -323,12 +322,9 @@ Please guide me regarding the next steps.
           className="
             relative
             mx-auto
-            min-h-[590px] sm:min-h-[570px]
             w-full
             max-w-[640px]
             lg:mx-0
-            lg:h-[490px]
-            lg:min-h-0
             lg:max-w-none
           "
         >
@@ -342,18 +338,15 @@ Please guide me regarding the next steps.
               relative
               scroll-mt-6
               flex
-              lg:absolute
-              lg:inset-0
               w-full
               flex-col
-              rounded-[34px]
+              rounded-[22px]
               border
               border-black/[0.07]
               bg-white
               p-4
               shadow-[0_36px_90px_rgba(15,35,70,0.12)]
               sm:p-5
-              lg:rounded-[38px]
               lg:p-6
             "
           >
@@ -688,7 +681,6 @@ Please guide me regarding the next steps.
 
                 <button
                   type="submit"
-                  style={{ borderRadius: "9999px" }}
                   className="
                     group
                     flex
@@ -697,7 +689,7 @@ Please guide me regarding the next steps.
                     items-center
                     justify-center
                     gap-2.5
-                    rounded-full
+                    rounded-[17px]
                     bg-[#2452C5]
                     text-[14px]
                     font-semibold

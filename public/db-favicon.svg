@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
   <title>DeedBanwao</title>
-  <g fill="none" stroke-linejoin="miter" stroke-linecap="square">
-    <path d="M28 292 300 36 572 292H478V492H128V292Z" stroke="#102A43" stroke-width="27"/>
-    <path d="M382 83H472V222" stroke="#102A43" stroke-width="27"/>
-    <path d="M196 278H412M196 326H412M196 374H412M196 422H326" stroke="#102A43" stroke-width="23"/>
+  <rect width="600" height="600" rx="132" fill="#FFFFFF" />
+  <g transform="translate(54, 84) scale(0.82)" fill="none" stroke-linejoin="miter" stroke-linecap="square">
+    <path d="M28 292 300 36 572 292H478V492H128V292Z" stroke="#102A43" stroke-width="34"/>
+    <path d="M382 83H472V222" stroke="#102A43" stroke-width="34"/>
+    <path d="M196 278H412M196 326H412M196 374H412M196 422H326" stroke="#102A43" stroke-width="28"/>
   </g>
 </svg>

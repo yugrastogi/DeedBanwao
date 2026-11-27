@@ -23,7 +23,6 @@ const ContactActions = ({ isLight = false }) => {
       <a
         href={`tel:${phoneNumber.replace(/\s/g, "")}`}
         aria-label="Call Now"
-        style={{ borderRadius: "22px" }}
         className={`
           flex
           h-10
@@ -36,7 +35,7 @@ const ContactActions = ({ isLight = false }) => {
           justify-center
           gap-2
 
-          rounded-[22px]
+          rounded-[16px]
 
           px-3
 
@@ -87,7 +86,6 @@ const ContactActions = ({ isLight = false }) => {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="WhatsApp"
-        style={{ borderRadius: "22px" }}
         className="
           flex
           h-10
@@ -100,7 +98,7 @@ const ContactActions = ({ isLight = false }) => {
           justify-center
           gap-2
 
-          rounded-[22px]
+          rounded-[16px]
 
           bg-[#2452C5]
 
