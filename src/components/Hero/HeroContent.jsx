@@ -695,7 +695,7 @@ Please guide me regarding the next steps.
                     items-center
                     justify-center
                     gap-2.5
-                    rounded-[22px]
+                    rounded-full
                     bg-[#2452C5]
                     text-[14px]
                     font-semibold
